@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>You're invited to LoveCo</title>
-<meta name="description" content="Your partner invited you to LoveCo: doodles, photos and a question a day, straight to each other's home screens.">
+<title>Your partner guessed 6 things about you 👀</title>
+<meta name="description" content="Answer the same 6, then see who knows who better. LoveCo: little games for two, plus doodles that show up on each other's home screen. Free.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
@@ -25,19 +25,32 @@
   .btn.alt { background:#fff; }
   .note { font-size:13px; min-height:18px; color:var(--sub); text-align:center; margin-top:8px; }
   .small { font-size:13.5px; }
+  .steps { margin:0; padding-left:22px; display:flex; flex-direction:column; gap:8px; }
+  .steps li { font-weight:500; font-size:15px; line-height:1.4; color:var(--ink); padding-left:2px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="env">💌</div>
-  <h1>Your partner is waiting for you on LoveCo</h1>
-  <p>Send each other doodles, photos and a question a day, straight to each other's home screens.</p>
+  <h1>Your partner guessed 6 things about you 👀</h1>
+  <p>Answer the same 6, then see who knows who better.</p>
   <div class="card">
     <button class="btn" id="get">Get LoveCo</button>
     <div class="note" id="copied">We copy your invite, so LoveCo opens it for you after installing.</div>
   </div>
   <p class="small">Already have LoveCo? <a href="#" id="open" style="color:var(--ink);font-weight:700">Open my invite</a></p>
   <p class="small" id="first" style="display:none;color:var(--ink);font-weight:700">Get LoveCo first, then come back and tap here. Your invite is waiting.</p>
+  <div class="card">
+    <div class="step">How it works</div>
+    <ol class="steps">
+      <li>Get LoveCo. It's free on iPhone and Android.</li>
+      <li>Open LoveCo and it picks up your invite. If it doesn't, come back to this page and tap Open my invite.</li>
+      <li>Play the same 6: answer for you and guess what your partner said. No account needed yet.</li>
+      <li>Sign up to save your answers. It takes 10 seconds. Then see your results side by side.</li>
+      <li>Coo hatches on both your phones, and stop 2 of your road trip opens.</li>
+    </ol>
+  </div>
+  <p class="small">LoveCo: little games for two, plus doodles that show up on each other's home screen.</p>
 </div>
 <script>
 (function () {

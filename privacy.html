@@ -11,12 +11,12 @@
 
 <span class="kick">Legal</span>
 <h1>Privacy Policy</h1>
-<p><em>Last updated: 3 November 2026</em></p>
+<p><em>Last updated: 2 December 2026</em></p>
 <div class="box">
 <h3 style="margin-top:0">The short version</h3>
 <ul>
 <li>What you draw, write and share is for you and your partner. Nobody else in LoveCo sees it.</li>
-<li>No ads. We never sell your data or share it with advertisers.</li>
+<li>No ads in the App, and we never sell your data. To see which of our own ads and invite links bring new couples to LoveCo, we use AppsFlyer (details below).</li>
 <li>We measure how the app is used (which screens and buttons) to make it better. We never send what you write or draw to analytics.</li>
 <li>Delete your account any time in Settings and your data is removed.</li>
 </ul></div>
@@ -41,6 +41,7 @@
 <ul>
 <li><strong>Usage analytics (PostHog):</strong> which screens you open and which features you use (for example "sent a doodle" or "opened a letter"), linked to your account identifier, plus device model, iOS version and app version. We use this to understand what works and fix what doesn't.</li>
 <li><strong>Crash reports (Firebase Crashlytics):</strong> technical details when the app crashes.</li>
+<li><strong>Install and ad measurement (AppsFlyer):</strong> when you install and open the App, AppsFlyer records where the install came from (for example your partner's invite link or one of our ads), with a device identifier (on Android this includes the Google advertising ID; on iPhone we don't ask for the advertising identifier), your account identifier, and a few in-app events: signing up, pairing, sharing an invite and starting a free trial. We use this to measure our advertising. It never includes what you write, draw or answer.</li>
 <li><strong>Notification tokens:</strong> so we can deliver notifications and widget updates to your devices.</li>
 </ul>
 <h3>On this website (getloveco.com)</h3>
@@ -50,7 +51,7 @@
 <li><strong>New version list:</strong> if you leave your email address to hear when the new version of LoveCo is live on the App Store, we store it with PostHog and use it only for that one email. Email us any time to be removed. We delete the list after that email has gone out.</li>
 </ul>
 <h3>Subscriptions</h3>
-<p>Purchases are handled by Apple and RevenueCat. We receive whether you have LoveCo Plus (active, trial or expired) so we can give it to your partner too. We never see your payment details.</p>
+<p>Purchases are handled by Apple, Google Play and RevenueCat. We receive whether you have LoveCo Plus (active, trial or expired) so we can give it to your partner too. RevenueCat also tells AppsFlyer about purchases (the plan and the amount after the store's fee) so we can measure our ads. We never see your payment details.</p>
 
 <h2>2. How we use it</h2>
 <ul>
@@ -66,7 +67,8 @@
 <ul>
 <li><strong>Google Firebase</strong>: sign-in, database, file storage, server functions, notifications and crash reports.</li>
 <li><strong>PostHog</strong>: product analytics in the App, visit counts and the Android and new version email lists on this website.</li>
-<li><strong>RevenueCat</strong> and <strong>Apple</strong>: subscriptions.</li>
+<li><strong>RevenueCat</strong>, <strong>Apple</strong> and <strong>Google Play</strong>: subscriptions.</li>
+<li><strong>AppsFlyer</strong>: measuring where installs come from, for our advertising and analytics. Ad networks we advertise with (such as TikTok) receive install results through AppsFlyer to measure our ads.</li>
 <li><strong>Apple Push Notification service</strong>: notifications and widget updates.</li>
 </ul>
 <p>Some of these providers store data outside the UK (for example in the United States) under appropriate safeguards. We may also disclose information if the law requires it.</p>
@@ -75,7 +77,7 @@
 <p>Data is sent over encrypted connections and stored with Google Firebase. Security rules limit a couple's content to the two members of that couple. Invite links are single-use.</p>
 
 <h2>5. How long we keep it</h2>
-<p>We keep your data while your account exists. If you unpair, your shared space is kept for 30 days in case you pair with the same person again, then deleted. If you delete your account, your personal data is removed from our servers.</p>
+<p>We keep your data while your account exists. If you unpair, your shared space is kept for 30 days in case you pair with the same person again, then deleted. If you delete your account, your personal data is removed from our servers, and we ask RevenueCat, PostHog and AppsFlyer to delete what they hold about you.</p>
 
 <h2>6. Your rights</h2>
 <ul>

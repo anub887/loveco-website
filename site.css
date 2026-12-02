@@ -435,3 +435,21 @@ footer a{text-decoration:none;color:var(--sub);font-weight:600}footer a:hover{co
 .os-android .stores .appstore.big:not(.gp):after{display:none}
 .appstore.gp svg path:nth-child(1){fill:#4FC3F7}.appstore.gp svg path:nth-child(2){fill:#FFD54F}.appstore.gp svg path:nth-child(3){fill:#FF5A5F}.appstore.gp svg path:nth-child(4){fill:#43D17A}
 @media (min-width:720px){.stores .appstore.big b{font-size:32px}}
+
+/* 5.0 (Dec 2026): the top mirrors the app's Welcome (Coo, the question, three tiles); each feature shows its App Store frame */
+.hero-coo{width:120px;margin:0 auto -4px}
+.hero-v2 h1.long{font-size:clamp(38px,6.4vw,76px);max-width:15ch}
+.tiles{list-style:none;margin:22px auto 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:560px}
+.tiles li{display:grid;justify-items:center;align-content:start;gap:6px;background:#fff;border:2.5px solid var(--ink);border-radius:18px;box-shadow:0 3px 0 var(--ink);padding:12px 6px 14px;font:800 15.5px/1.2 var(--f-d);text-align:center;text-wrap:balance}
+.tiles li span{font-size:28px;line-height:1}
+section.frames{padding-top:40px}
+.frames .feat{padding:30px 0}
+.shot.frame{width:min(270px,68vw);margin:0 auto;border-radius:30px}
+@media (min-width:900px){section.frames{padding-top:70px}.frames .feat{padding:44px 0}.shot.frame{width:300px}}
+@media (max-width:720px){
+  .hero-coo{width:96px}
+  .tiles{margin-top:14px;gap:8px}
+  .tiles li{font-size:13.5px;padding:10px 4px 12px;border-width:2px;border-radius:16px}
+  .tiles li span{font-size:24px}
+  .frames .demo{min-height:0}
+}
